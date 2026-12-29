@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة mkdocs_statistics_plugin للغة APL
 
 مكتبة mkdocs_statistics_plugin للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_statistics_plugin`.
